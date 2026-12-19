@@ -14,7 +14,7 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@fontsource-variable/geist": "^5.3.1",
     "@fontsource/inter": "^5.3.2",
     "@google/genai": "^3.11.1",
